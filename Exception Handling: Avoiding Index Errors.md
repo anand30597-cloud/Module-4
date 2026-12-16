@@ -11,8 +11,26 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+```
+# Define a dictionary with key-value pairs
+my_dict = {"banana": "yellow", "apple": "red", "grape": "purple", "kiwi": "green"}
 
+# Sort by Keys (alphabetically)
+sorted_by_keys = dict(sorted(my_dict.items()))
+
+# Sort by Values (alphabetically)
+sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
+
+# Display the original and sorted dictionaries
+print("Original Dictionary:", my_dict)
+print("Sorted by Keys:", sorted_by_keys)
+print("Sorted by Values:", sorted_by_values)
+```
 ## Output
-
+```
+Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Keys: {'apple': 'red', 'banana': 'yellow', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Values: {'kiwi': 'green', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
+```
 ## Result
+Successfully Solved
